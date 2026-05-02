@@ -1,0 +1,15 @@
+{
+  "name": "backend-track-workspace",
+  "private": true,
+  "scripts": {
+    "pretest": "npm run start --workspace=pretest_app",
+    "vehicle": "npm run start --workspace=vehicle_scheduling",
+    "notifications": "npm run start --workspace=notification_app_be"
+  },
+  "workspaces": [
+    "logging_middleware",
+    "pretest_app",
+    "vehicle_scheduling",
+    "notification_app_be"
+  ]
+}

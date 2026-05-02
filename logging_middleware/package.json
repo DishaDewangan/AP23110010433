@@ -1,0 +1,6 @@
+{
+  "name": "logging_middleware",
+  "version": "1.0.0",
+  "description": "Remote logging helper for evaluation APIs",
+  "main": "src/index.js"
+}

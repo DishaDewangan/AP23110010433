@@ -1,0 +1,13 @@
+{
+  "name": "notification_app_be",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node src/run.js",
+    "priority": "node src/run.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "logging_middleware": "file:../logging_middleware"
+  }
+}
